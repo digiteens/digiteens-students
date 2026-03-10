@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "DIGI-Teens",
+    "slug": "digi-teens",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Logo.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/Logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/IconDigiteens.icon",
+      "bundleIdentifier": "com.mobilefrontend.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/IconDigiteens.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.locked_l.mobilefrontend"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c8b72469-8c58-4e45-9c2c-05027af2e9d8"
+      }
+    }
+  }
+}
