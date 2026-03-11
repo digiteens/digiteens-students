@@ -474,6 +474,6 @@ This project is licensed under the Apache License 2.0 – see the LICENSE file f
 ## 👤 Acknowledgments
 
 This study was carried out within the “Improving digital wellbeing with and for teens: a gamified and personalized intelligent system” project – funded by the European Union – Next Generation EU, Mission 4 Component 1, within the PRIN 2022 program (CUP E53D23007840006).
-We also want to truly thank Andrea Sillano, Giuseppe Arbore and Chiara Ceccarini who externally collaborated with us.
+We also want to truly thank Andrea Sillano and Giuseppe Arbore who collaborated with us.
 
 ---
